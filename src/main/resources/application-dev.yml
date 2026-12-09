@@ -1,0 +1,10 @@
+# Perfil de desenvolvimento local (mvn spring-boot:run -Dspring-boot.run.profiles=dev)
+# Valores locais apenas — em produção tudo vem de variáveis de ambiente.
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/comanda_digital
+    username: postgres
+    password: postgres
+app:
+  jwt:
+    secret: chave-somente-para-desenvolvimento-local-1234567890
